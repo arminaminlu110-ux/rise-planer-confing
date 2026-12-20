@@ -1,0 +1,9 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.2.0",
+  "minSupportedVersionCode": 2,
+  "forceUpdate": true,
+  "storeUrl": "myket://details?id=com.risewitharmin.planner",
+  "fallbackUrl": "https://myket.ir/app/com.risewitharmin.planner",
+  "message": "برای ادامه استفاده از RISE، لطفاً نسخه جدید را از مایکت نصب کنید."
+}
